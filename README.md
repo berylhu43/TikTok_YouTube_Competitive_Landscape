@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/25887032/README.md)
 # Short-Video Performance Analytics: TikTok vs YouTube Shorts
 
 > *Data Science for Algorithmic Marketing — Final Project*
